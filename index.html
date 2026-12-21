@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Choose the plan that works best for you.">
+  <title>Pricing Plans</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section class="pricing-section" aria-labelledby="pricing-title">
+      <div class="intro">
+        <span class="eyebrow">SIMPLE, TRANSPARENT PRICING</span>
+        <h1 id="pricing-title">Choose your perfect plan</h1>
+        <p>Everything you need to do your best work. Start free and upgrade whenever you're ready.</p>
+        <div class="billing-toggle" role="group" aria-label="Billing period">
+          <button class="billing-button active" type="button" data-period="monthly" aria-pressed="true">Monthly</button>
+          <button class="billing-button" type="button" data-period="yearly" aria-pressed="false">Yearly <span class="save-tag">Save 20%</span></button>
+        </div>
+      </div>
+
+      <div class="pricing-grid">
+        <article class="plan-card">
+          <div class="plan-icon starter-icon" aria-hidden="true">✦</div>
+          <h2>Starter</h2>
+          <p class="plan-description">A simple start for personal projects.</p>
+          <div class="price-line">
+            <span class="currency">₹</span><span class="price" data-monthly="0" data-yearly="0">0</span>
+            <span class="billing-label">/ per month</span>
+          </div>
+          <p class="plan-note">Free forever</p>
+          <a class="cta secondary-cta" href="mailto:hello@example.com?subject=Starter%20Plan">Get started</a>
+          <div class="feature-divider"></div>
+          <h3>What's included</h3>
+          <ul>
+            <li>✓ 1 project</li>
+            <li>✓ Basic analytics</li>
+            <li>✓ Community support</li>
+            <li>✓ 1 GB storage</li>
+          </ul>
+        </article>
+
+        <article class="plan-card popular-card">
+          <span class="popular-ribbon">MOST POPULAR</span>
+          <div class="plan-icon pro-icon" aria-hidden="true">✧</div>
+          <h2>Pro</h2>
+          <p class="plan-description">More power for growing ideas.</p>
+          <div class="price-line">
+            <span class="currency">₹</span><span class="price" data-monthly="499" data-yearly="399">499</span>
+            <span class="billing-label">/ per month</span>
+          </div>
+          <p class="plan-note">Billed <span class="billing-cycle">monthly</span></p>
+          <a class="cta primary-cta" href="mailto:hello@example.com?subject=Pro%20Plan">Choose Pro <span aria-hidden="true">→</span></a>
+          <div class="feature-divider"></div>
+          <h3>Everything in Starter, plus</h3>
+          <ul>
+            <li>✓ Unlimited projects</li>
+            <li>✓ Advanced analytics</li>
+            <li>✓ Priority support</li>
+            <li>✓ 50 GB storage</li>
+            <li>✓ Team collaboration</li>
+          </ul>
+        </article>
+
+        <article class="plan-card">
+          <div class="plan-icon team-icon" aria-hidden="true">✺</div>
+          <h2>Business</h2>
+          <p class="plan-description">Tools to help your team scale.</p>
+          <div class="price-line">
+            <span class="currency">₹</span><span class="price" data-monthly="999" data-yearly="799">999</span>
+            <span class="billing-label">/ per month</span>
+          </div>
+          <p class="plan-note">Billed <span class="billing-cycle">monthly</span></p>
+          <a class="cta secondary-cta" href="mailto:hello@example.com?subject=Business%20Plan">Choose Business</a>
+          <div class="feature-divider"></div>
+          <h3>Everything in Pro, plus</h3>
+          <ul>
+            <li>✓ Unlimited team members</li>
+            <li>✓ Custom reports</li>
+            <li>✓ Dedicated support</li>
+            <li>✓ 500 GB storage</li>
+            <li>✓ Advanced security</li>
+          </ul>
+        </article>
+      </div>
+      <p class="footer-note">All prices are in INR. Yearly prices are shown as an equivalent monthly rate, billed annually.</p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
